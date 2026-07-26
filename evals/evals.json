@@ -1,0 +1,23 @@
+[
+  {
+    "id": "roadmap-avocado",
+    "prompt": "Create a product roadmap whiteboard for a SaaS company. Three columns: Now, Next, Later. Six initiative cards split across columns. Professional but not stiff.",
+    "expected_style": "avocado-press",
+    "expected_shape_count_min": 10,
+    "notes": "Tests basic multi-column layout, header, cards, legend. Avocado-press is the natural pick: medium formality, clear duotone."
+  },
+  {
+    "id": "retro-coral",
+    "prompt": "Team retrospective board. Four quadrants: What went well, What didn't, What puzzles us, Action items. Warm and approachable — this is for the engineering team after a sprint.",
+    "expected_style": "coral",
+    "expected_shape_count_min": 8,
+    "notes": "Tests four-quadrant layout. Coral is warm and friendly — right for a team retrospective."
+  },
+  {
+    "id": "strategy-macchiato",
+    "prompt": "Executive strategy summary. One-pager for board review: company vision at top, three strategic pillars in the middle, key metrics at the bottom. Very professional.",
+    "expected_style": "macchiato",
+    "expected_shape_count_min": 6,
+    "notes": "Tests text-heavy, high-formality layout. Macchiato is the top pick for executive contexts."
+  }
+]

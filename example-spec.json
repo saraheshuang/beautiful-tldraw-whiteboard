@@ -1,0 +1,276 @@
+{
+  "style": "avocado-press",
+  "shapes": [
+    {
+      "id": "bg",
+      "type": "color-block",
+      "x": 0,
+      "y": 0,
+      "props": {
+        "w": 1600,
+        "h": 900,
+        "fill": "#FFFFFF",
+        "stroke": "none",
+        "cornerRadius": 0
+      }
+    },
+    {
+      "id": "accent-bar",
+      "type": "color-block",
+      "x": 0,
+      "y": 0,
+      "props": {
+        "w": 1600,
+        "h": 10,
+        "fill": "#0055A4",
+        "stroke": "none"
+      }
+    },
+    {
+      "id": "header-bg",
+      "type": "color-block",
+      "x": 80,
+      "y": 60,
+      "props": {
+        "w": 700,
+        "h": 80,
+        "fill": "#0055A4",
+        "cornerRadius": 6,
+        "text": "Product Roadmap — Q1 2026",
+        "textColor": "#FFFFFF",
+        "fontSize": 28,
+        "fontWeight": "bold",
+        "textAlign": "left",
+        "padding": 20
+      }
+    },
+    {
+      "id": "sub-label",
+      "type": "color-block",
+      "x": 80,
+      "y": 160,
+      "props": {
+        "w": 400,
+        "h": 36,
+        "fill": "#DCF4A2",
+        "cornerRadius": 4,
+        "text": "Engineering · Design · Product",
+        "textColor": "#0055A4",
+        "fontSize": 13,
+        "fontWeight": "bold",
+        "textAlign": "left",
+        "padding": 10
+      }
+    },
+    {
+      "id": "col-now",
+      "type": "color-block",
+      "x": 80,
+      "y": 220,
+      "props": {
+        "w": 440,
+        "h": 44,
+        "fill": "#0055A4",
+        "cornerRadius": 4,
+        "text": "NOW",
+        "textColor": "#FFFFFF",
+        "fontSize": 15,
+        "fontWeight": "bold",
+        "textAlign": "center",
+        "padding": 12
+      }
+    },
+    {
+      "id": "col-next",
+      "type": "color-block",
+      "x": 540,
+      "y": 220,
+      "props": {
+        "w": 440,
+        "h": 44,
+        "fill": "#0055A4",
+        "cornerRadius": 4,
+        "text": "NEXT",
+        "textColor": "#FFFFFF",
+        "fontSize": 15,
+        "fontWeight": "bold",
+        "textAlign": "center",
+        "padding": 12
+      }
+    },
+    {
+      "id": "col-later",
+      "type": "color-block",
+      "x": 1000,
+      "y": 220,
+      "props": {
+        "w": 520,
+        "h": 44,
+        "fill": "#0055A4",
+        "cornerRadius": 4,
+        "text": "LATER",
+        "textColor": "#FFFFFF",
+        "fontSize": 15,
+        "fontWeight": "bold",
+        "textAlign": "center",
+        "padding": 12
+      }
+    },
+    {
+      "id": "card-1",
+      "type": "color-block",
+      "x": 80,
+      "y": 284,
+      "props": {
+        "w": 440,
+        "h": 120,
+        "fill": "#F5F5F5",
+        "stroke": "#DCF4A2",
+        "strokeWidth": 2,
+        "cornerRadius": 6,
+        "text": "Auth redesign\nSingle sign-on, password-less login, session management overhaul",
+        "textColor": "#1A1A1A",
+        "fontSize": 14,
+        "fontWeight": "normal",
+        "textAlign": "left",
+        "padding": 16
+      }
+    },
+    {
+      "id": "card-2",
+      "type": "color-block",
+      "x": 80,
+      "y": 424,
+      "props": {
+        "w": 440,
+        "h": 120,
+        "fill": "#F5F5F5",
+        "stroke": "#DCF4A2",
+        "strokeWidth": 2,
+        "cornerRadius": 6,
+        "text": "Dashboard v2\nNew metrics overview, customisable widgets, export to CSV",
+        "textColor": "#1A1A1A",
+        "fontSize": 14,
+        "fontWeight": "normal",
+        "textAlign": "left",
+        "padding": 16
+      }
+    },
+    {
+      "id": "card-3",
+      "type": "color-block",
+      "x": 540,
+      "y": 284,
+      "props": {
+        "w": 440,
+        "h": 120,
+        "fill": "#F5F5F5",
+        "stroke": "#DCF4A2",
+        "strokeWidth": 2,
+        "cornerRadius": 6,
+        "text": "Mobile app\nNative iOS and Android, offline mode, push notifications",
+        "textColor": "#1A1A1A",
+        "fontSize": 14,
+        "fontWeight": "normal",
+        "textAlign": "left",
+        "padding": 16
+      }
+    },
+    {
+      "id": "card-4",
+      "type": "color-block",
+      "x": 540,
+      "y": 424,
+      "props": {
+        "w": 440,
+        "h": 120,
+        "fill": "#F5F5F5",
+        "stroke": "#DCF4A2",
+        "strokeWidth": 2,
+        "cornerRadius": 6,
+        "text": "API v3\nGraphQL endpoint, rate limiting, developer portal",
+        "textColor": "#1A1A1A",
+        "fontSize": 14,
+        "fontWeight": "normal",
+        "textAlign": "left",
+        "padding": 16
+      }
+    },
+    {
+      "id": "card-5",
+      "type": "color-block",
+      "x": 1000,
+      "y": 284,
+      "props": {
+        "w": 520,
+        "h": 120,
+        "fill": "#F5F5F5",
+        "stroke": "#e0e0e0",
+        "strokeWidth": 1,
+        "cornerRadius": 6,
+        "text": "Integrations marketplace\nSlack, Jira, Salesforce, Zapier connectors",
+        "textColor": "#888888",
+        "fontSize": 14,
+        "fontWeight": "normal",
+        "textAlign": "left",
+        "padding": 16
+      }
+    },
+    {
+      "id": "card-6",
+      "type": "color-block",
+      "x": 1000,
+      "y": 424,
+      "props": {
+        "w": 520,
+        "h": 120,
+        "fill": "#F5F5F5",
+        "stroke": "#e0e0e0",
+        "strokeWidth": 1,
+        "cornerRadius": 6,
+        "text": "AI assistant\nIn-product copilot, smart suggestions, anomaly detection",
+        "textColor": "#888888",
+        "fontSize": 14,
+        "fontWeight": "normal",
+        "textAlign": "left",
+        "padding": 16
+      }
+    },
+    {
+      "id": "legend-shipped",
+      "type": "color-block",
+      "x": 80,
+      "y": 800,
+      "props": {
+        "w": 180,
+        "h": 32,
+        "fill": "#DCF4A2",
+        "cornerRadius": 4,
+        "text": "▪ Active / confirmed",
+        "textColor": "#0055A4",
+        "fontSize": 12,
+        "fontWeight": "bold",
+        "textAlign": "left",
+        "padding": 8
+      }
+    },
+    {
+      "id": "legend-later",
+      "type": "color-block",
+      "x": 276,
+      "y": 800,
+      "props": {
+        "w": 160,
+        "h": 32,
+        "fill": "#e0e0e0",
+        "cornerRadius": 4,
+        "text": "▪ Exploratory",
+        "textColor": "#888888",
+        "fontSize": 12,
+        "fontWeight": "bold",
+        "textAlign": "left",
+        "padding": 8
+      }
+    }
+  ]
+}
