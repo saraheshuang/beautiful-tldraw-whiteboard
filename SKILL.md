@@ -1,3 +1,12 @@
+---
+name: beautiful-tldraw-whiteboard
+description: >-
+  Build beautiful, editable tldraw whiteboards from natural language. 35
+  curated colour palettes (Restrained / Balanced / Bold). Outputs board.png +
+  board.tldr. Use when the user asks for a whiteboard, diagram, or visual board
+  in tldraw.
+---
+
 # beautiful-tldraw-whiteboard — Agent Skill
 
 You are using this skill to build a beautiful, editable tldraw whiteboard.
